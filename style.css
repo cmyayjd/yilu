@@ -3,7 +3,6 @@
   --text: #e9edf5;
   --body: #cdd3df;
   --muted: #98a1b3;
-  --faint: #687083;
   --line: rgba(255, 255, 255, 0.08);
   --link: #ffb48f;
 }
@@ -103,7 +102,7 @@ ul {
 }
 
 .meta {
-  color: var(--faint);
+  color: var(--muted);
   font-size: 14px;
 }
 
@@ -120,7 +119,7 @@ ul {
 
 .site-footer p {
   margin: 0;
-  color: var(--faint);
+  color: var(--muted);
   font-size: 13px;
 }
 
